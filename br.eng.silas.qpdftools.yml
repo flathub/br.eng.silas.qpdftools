@@ -21,8 +21,8 @@ modules:
       - --disable-gtk
     sources:
       - type: archive
-        url: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.gz
-        sha256: caf199e3f233f1290b27d0972d636f66c303355f2353309b7bfddf1edda06b3d
+        url: https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz
+        sha256: a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594
         x-checker-data:
           type: anitya
           project-id: 1157
@@ -35,8 +35,8 @@ modules:
       - -DCMAKE_BUILD_TYPE=Release
     sources:
       - type: archive
-        url: https://github.com/qpdf/qpdf/archive/refs/tags/v12.4.3.tar.gz
-        sha256: 92d3e8c7578569a44c54359fdf8a45bcbb42d2c0f5b9fa19311f878a3c88a896
+        url: https://github.com/qpdf/qpdf/archive/refs/tags/v12.4.4.tar.gz
+        sha256: 31986cd56d18568373f89e7970d1836333c0077e1d55f8923e15181b9c3969b5
         x-checker-data:
           type: anitya
           project-id: 5542
